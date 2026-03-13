@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="scroll-smooth">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Automatizzo.AI | Automatização de Processos com Inteligência Artificial</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+font-family:'Inter',sans-serif;
+background-color:#0a0f1a;
+}
+
+.text-cyan-logo{color:#38bdf8;}
+.bg-cyan-logo{background-color:#38bdf8;}
+.border-cyan-logo{border-color:#38bdf8;}
+
+.shadow-glow{
+box-shadow:0 0 20px rgba(56,189,248,0.2);
+}
+
+details summary::-webkit-details-marker{
+display:none;
+}
+
+</style>
+</head>
+
+<body class="text-gray-200 selection:bg-cyan-900">
+
+<header class="fixed w-full z-50 bg-[#0a0f1a]/90 backdrop-blur-md border-b border-gray-800">
+
+<div class="container mx-auto px-4 md:px-6 py-4 flex justify-between items-center">
+
+<div class="flex items-center gap-3">
+
+<span class="text-xl md:text-2xl font-bold text-cyan-logo italic tracking-tighter">
+Automatizzo<span class="text-white">.AI</span>
+</span>
+
+</div>
+
+<nav class="hidden md:flex space-x-8 text-sm font-medium">
+
+</nav>
+
+<div class="flex items-center gap-3">
+
+<button
+class="bg-cyan-logo text-black px-4 py-2 md:px-6 md:py-2 rounded-full font-bold text-[10px] md:text-sm hover:scale-105 transition shadow-glow whitespace-nowrap">
+Falar no WhatsApp
+</button>
+
+<button id="mobile-menu-button" class="md:hidden text-cyan-logo">
+
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+d="M4 6h16M4 12h16m-7 6h7"></path>
+
+</svg>
+
+</button>
+
+</div>
+</div>
+
+<div id="mobile-menu"
+class="hidden md:hidden bg-[#0a0f1a] border-b border-gray-800 px-6 py-4 space-y-4 text-center">
+
+<a href="#solucoes" class="block text-sm hover:text-cyan-logo transition">O que fazemos</a>
+
+<a href="#ia-social" class="block text-sm hover:text-cyan-logo transition">IA Social</a>
+
+<a href="#diferenciais" class="block text-sm hover:text-cyan-logo transition">Diferenciais</a>
+
+<a href="#faq" class="block text-sm hover:text-cyan-logo transition">FAQ</a>
+
+</div>
+
+</header>
+
+<section id="inicio" class="min-h-screen flex items-center pt-20 px-6">
+
+<div class="container mx-auto text-center">
+
+<h1 class="text-4xl md:text-7xl font-bold mb-6 leading-tight">
+
+Sua empresa no piloto automático com <br>
+
+<span class="text-cyan-logo">Inteligência Artificial</span>
+
+</h1>
+
+<p class="text-gray-400 text-lg md:text-xl max-w-3xl mx-auto mb-10">
+
+Criamos fluxos inteligentes e automações sob medida que se adaptam ao seu jeito de trabalhar.
+Ganhe escala e elimine o trabalho manual sem mudar suas ferramentas.
+
+</p>
+
+<button
+class="inline-block bg-cyan-logo text-black px-10 py-4 rounded-lg font-bold text-lg hover:brightness-110 transition shadow-glow">
+Entre em contato
+</button>
+
+</div>
+
+</section>
+
+<section id="diferenciais" class="py-24 bg-black/20 text-center">
+
+<div class="container mx-auto px-6">
+
+<div class="text-center mb-16">
+
+<h2 class="text-3xl md:text-4xl font-bold mb-4">
+Tecnologia que respeita o seu modo de fazer
+</h2>
+
+<p class="text-gray-400 max-w-2xl mx-auto">
+
+Na Automatizzo, não forçamos sua empresa a caber em um software.
+Nós moldamos a tecnologia para que ela funcione exatamente como você precisa.
+
+</p>
+
+</div>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<div class="p-8 rounded-2xl bg-gray-900/50 border border-gray-800 hover:border-cyan-logo transition">
+
+<div class="text-cyan-logo mb-4 text-3xl font-bold">01.</div>
+
+<h3 class="text-xl font-bold mb-3">
+Agnóstico de Ferramentas
+</h3>
+
+<p class="text-gray-400">
+
+Nossa IA se integra ao seu ecossistema atual.
+
+</p>
+
+</div>
+
+<div class="p-8 rounded-2xl bg-gray-900/50 border border-gray-800 hover:border-cyan-logo transition">
+
+<div class="text-cyan-logo mb-4 text-3xl font-bold">02.</div>
+
+<h3 class="text-xl font-bold mb-3">
+Feito Sob Medida
+</h3>
+
+<p class="text-gray-400">
+
+Cada fluxo é construído do zero para sua empresa.
+
+</p>
+
+</div>
+
+<div class="p-8 rounded-2xl bg-gray-900/50 border border-gray-800 hover:border-cyan-logo transition">
+
+<div class="text-cyan-logo mb-4 text-3xl font-bold">03.</div>
+
+<h3 class="text-xl font-bold mb-3">
+Para Qualquer Área
+</h3>
+
+<p class="text-gray-400">
+
+Metodologia adaptável a qualquer setor.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer class="py-20 border-t border-gray-800 bg-black/60 text-center px-6">
+
+<div class="container mx-auto">
+
+<h2 class="text-3xl md:text-5xl font-bold mb-6 italic">
+Pronto para transformar sua operação?
+</h2>
+
+<button
+class="inline-block bg-cyan-logo text-black px-12 py-5 rounded-full font-bold text-xl shadow-glow hover:scale-105 transition mb-16">
+
+🚀 Fale conosco agora
+
+</button>
+
+<div class="flex justify-center gap-8 font-bold text-gray-500">
+
+<span class="hover:text-cyan-logo cursor-pointer">E-mail</span>
+<span class="hover:text-cyan-logo cursor-pointer">Instagram</span>
+
+</div>
+
+<p class="text-gray-500 mt-6 text-sm italic">
+© 2026 Automatizzo.AI - Todos os direitos reservados.
+</p>
+
+</div>
+
+</footer>
+
+<script>
+
+const btn=document.getElementById('mobile-menu-button');
+const menu=document.getElementById('mobile-menu');
+
+btn.addEventListener('click',()=>{
+menu.classList.toggle('hidden');
+});
+
+</script>
+
+</body>
+</html>
